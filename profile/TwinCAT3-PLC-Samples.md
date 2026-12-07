@@ -13,7 +13,7 @@
 While these samples are free to use, please note:
 
   * **AS-IS:** Code is provided "as-is" for educational and starting-point purposes.
-  * **WITHOUT Support:** Code is provided "as-is".
+  * **WITHOUT Support:** No support is provided for these samples.
   * **Feedback:** Found a bug in a sample? Feel free to open an Issue or a Pull Request\!
 
 ## ⚖️ Disclaimer

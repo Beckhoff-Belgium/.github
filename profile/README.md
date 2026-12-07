@@ -6,11 +6,9 @@ This space is dedicated to supporting our community of engineers and developers 
 ## 💡 About Our Repositories
 The contents of this organization are curated by our local application and support engineers. We believe in empowering our customers through shared knowledge and practical examples.
 
- **Free to Use:** * All samples, function blocks, and scripts shared here are provided **free of charge**. 
- 
- You are welcome to use, modify, and integrate them into your own projects by **respecting the disclaimer**. 
- 
- BUT Always check the licenses in the specific repository for any **(third) party** licenses to be respected.
+**Free to Use:** All samples, function blocks, and scripts shared here are provided **free of charge**. You are welcome to use, modify, and integrate them into your own projects by **respecting the disclaimer**.
+
+**Licenses:** Always check the license in each repository, as third-party licenses may apply.
 
 ## 🛠 Featured Repositories
 
@@ -19,18 +17,18 @@ The contents of this organization are curated by our local application and suppo
 | [**TwinCAT3-Git-TwinCAT-Settings**](https://github.com/Beckhoff-Belgium/TwinCAT3-Git-TwinCAT-Settings) | Best practices XAE environment setup for git in TwinCAT. |
 | [**TwinCAT3-PLC-Samples**](./TwinCAT3-PLC-Samples.md) | A variety of TwinCAT PLC examples | 
 | [**TwinCAT3-HMI-Samples**](./TwinCAT3-HMI-Samples.md) | A variety of TwinCAT HMI examples | 
-| [**TwinCAT3-Safety-Samples**](./TwinCAT3-Safety-Samples.md) | A variety of TwinCAT Safety examples | 
+| [**TwinCAT3-Safety-Samples**](./TwinCAT3-Safety-Samples.md) | TwinCAT Safety examples (coming soon) | 
 | [**TwinCAT3-Motion-Samples**](./TwinCAT3-Motion-Samples.md) | A variety of TwinCAT Motion examples | 
 | [**TwinCAT3-Vision-Samples**](./TwinCAT3-Vision-Samples.md) | A variety of TwinCAT Vision examples | 
 | [**TwinCAT3-TR-Samples**](./TwinCAT3-TR-Samples.md) | A variety of supporting samples for training sessions | 
-| [**Other-Samples**](./TwinCAT3-Other-Samples.md) | A variety of other examples | 
+| [**TwinCAT3-Other-Samples**](./TwinCAT3-Other-Samples.md) | A variety of other examples and tools | 
 
 ## 🤝 Support & Contributions
 
 While these samples are free to use, please note:
 
   * **AS-IS:** Code is provided "as-is" for educational and starting-point purposes.
-  * **WITHOUT Support:** Code is provided "as-is".
+  * **WITHOUT Support:** No support is provided for these samples.
   * **Feedback:** Found a bug in a sample? Feel free to open an Issue or a Pull Request\!
 
 ## ⚖️ Disclaimer

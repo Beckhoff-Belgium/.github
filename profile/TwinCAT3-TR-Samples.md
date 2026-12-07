@@ -2,14 +2,14 @@
 
 | Topics | Keywords | Name | Description | Creation Date | Last Update |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Vision | `tf2000` `tf7000` | [**BasicExercises**](https://github.com/Beckhoff-Belgium/TR-Vision-BasicExercises) | _Add description_ | 2025-05-08 | 2026-04-30 |
+| Vision | `tf2000` `tf7000` | [**BasicExercises**](https://github.com/Beckhoff-Belgium/TR-Vision-BasicExercises) | Basic exercises for the TwinCAT Vision training sessions | 2025-05-08 | 2026-04-30 |
 
 ## 🤝 Support & Contributions
 
 While these samples are free to use, please note:
 
   * **AS-IS:** Code is provided "as-is" for educational and starting-point purposes.
-  * **WITHOUT Support:** Code is provided "as-is".
+  * **WITHOUT Support:** No support is provided for these samples.
   * **Feedback:** Found a bug in a sample? Feel free to open an Issue or a Pull Request\!
 
 ## ⚖️ Disclaimer
