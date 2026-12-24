@@ -2,7 +2,7 @@
 
 | Topics | Keywords | Name | Description | Creation Date | Last Update |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| CoAgentTools, with, CodingAgent | — | [**CoAgentTools_with_CodingAgent**](https://github.com/Beckhoff-Belgium/TE1700-CoAgentTools_with_CodingAgent) | Template that connects CoAgent Tools and TwinCAT guidances to any coding agent | 2026-11-30 | 2026-12-22 |
+| CoAgentTools, with, CodingAgent | — | [**CoAgentTools_with_CodingAgent**](https://github.com/Beckhoff-Belgium/TE1700-CoAgentTools_with_CodingAgent) | Template that connects CoAgent Tools and TwinCAT guidances to any coding agent | 2026-11-30 | 2026-12-23 |
 | bsd | — | [**cheatsheet**](https://github.com/Beckhoff-Belgium/Tool-bsd-cheatsheet) | List of common commands for TwinCAT BSD | 2026-05-06 | 2026-04-08 |
 | Git | — | [**TwinCAT-Settings**](https://github.com/Beckhoff-Belgium/TwinCAT3-Git-TwinCAT-Settings) | Best practices XAE environment setup for git in TwinCAT | 2025-07-30 | 2026-04-15 |
 
